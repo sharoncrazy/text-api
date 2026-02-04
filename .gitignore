@@ -1,0 +1,35 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+
+# Databases - very important to ignore!
+*.db
+*.sqlite3
+*.db-journal
+*.db-shm
+*.db-wal
+app.db*
+*.db.*
+
+# Editor folders
+.vscode/
+.idea/
+
+# Secrets / config
+.env
+*.env.*
+config_secrets.py
+
+# Temporary / logs
+*.log
+temp/
+tmp/
